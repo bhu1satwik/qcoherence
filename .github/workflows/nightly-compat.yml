@@ -1,0 +1,22 @@
+name: nightly compatibility
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+jobs:
+  latest-qiskit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install with latest Qiskit stack
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e .
+          pip install --upgrade qiskit qiskit-aer
+      - name: Run suite against latest Qiskit
+        run: pytest -v
