@@ -9,7 +9,7 @@ description = "A native pytest plugin for testing and verifying quantum circuits
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
-authors = [{ name = "Bala Chandu" }]
+authors = [{ name = "Peruri Bhuvan Satwik", email = "bhu1satwik@gmail.com" }, { name = "Bala Chandu", email = "kotabalachandu23@gmail.com" }]
 keywords = ["quantum", "qiskit", "cirq", "pennylane", "pytest", "testing", "verification", "openqasm"]
 classifiers = [
   "Framework :: Pytest",
